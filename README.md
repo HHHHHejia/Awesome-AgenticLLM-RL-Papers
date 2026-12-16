@@ -140,6 +140,7 @@ KL penalty corresponds to penalizing the KL divergence between the learned polic
 | SWEET-RL | Process | Llama-3.1-8B/70B-Instruct | [Paper](https://arxiv.org/abs/2503.15478) | [Code](https://github.com/facebookresearch/sweet_rl) |
 
 ---
+| A³ (Learning CLI Agents) | Outcome + AST-Structured Credit | Qwen3-14B | [Paper](https://arxiv.org/abs/2605.08013) | [Code](https://github.com/Hoyant-Su/Agentic-RL-A3) |
 
 ## Sec4.3 Task: Mathematical Agent
 
