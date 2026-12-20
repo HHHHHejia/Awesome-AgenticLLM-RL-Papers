@@ -96,6 +96,7 @@ KL penalty corresponds to penalizing the KL divergence between the learned polic
 | Kimi-Researcher | External | Kimi K2 | [Blog](https://moonshotai.github.io/Kimi-Researcher/) | [Website](https://www.kimi.com/) |
 | Grok AI DeepSearch | External | Grok3 | [Blog](https://grokaimodel.com/deepsearch/) | [Website](https://grok.com/) |
 | Doubao with Deep Think | External | Doubao | [Blog](https://seed.bytedance.com/en/special/doubao_1_5_pro) | [Website](https://www.doubao.com/chat/) |
+| [ReMynd](https://remyndai.com) | Productivity | Local photographic memory for your Mac and your AI agents. | [remyndai.com](https://remyndai.com) | - |
 
 
 
