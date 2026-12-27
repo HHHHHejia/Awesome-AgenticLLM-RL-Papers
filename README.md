@@ -29,6 +29,7 @@ KL penalty corresponds to penalizing the KL divergence between the learned polic
 |--------|------|----------------|------|-------------|---------------|--------|------|----------|
 | **_PPO family_** |||||||||
 | PPO | 2017 | Policy gradient | Yes | No | Policy ratio clipping | Reward | [Paper](https://arxiv.org/abs/1707.06347) | - |
+| Dual-Clip PPO | 2020 | Policy gradient | Yes | No | Lower-bounded policy ratio clipping for negative advantages | Reward | [Paper](https://arxiv.org/abs/1912.09729) | - |
 | VAPO | 2025 | Policy gradient | Yes | Adaptive | Adaptive KL penalty + variance control | Reward + variance signal | [Paper](https://arxiv.org/abs/2504.05118) | - |
 | PF-PPO | 2024 | Policy gradient | Yes | Yes | Policy filtration | Noisy reward | [Paper](https://arxiv.org/abs/2409.06957) | [Code](https://github.com/DtYXs/verl/tree/pf-ppo) |
 | VinePPO | 2024 | Policy gradient | Yes | Yes | Unbiased value estimates | Reward | [Paper](https://arxiv.org/abs/2410.01679) | [Code](https://github.com/McGill-NLP/VinePPO) |
