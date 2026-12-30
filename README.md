@@ -66,6 +66,7 @@ KL penalty corresponds to penalizing the KL divergence between the learned polic
 | PAPO | 2025 | Surrogate of GRPO's | Yes | Yes | Implicit Perception Loss | Group-based reward | [Paper](https://arxiv.org/pdf/2507.06448) | [Code](https://github.com/MikeWangWZHL/PAPO) [Model](https://huggingface.co/collections/PAPOGalaxy/papo-qwen-686d92dd3d43b1ce698f851a) [Website](https://mikewangwzhl.github.io/PAPO/) |
 | Pass@k Training | 2025 | Same as GRPO's | Yes | Yes | Pass@k metric as reward | Group-based reward | [Paper](https://arxiv.org/abs/2508.10751) | [Code](https://github.com/RUCAIBox/Passk_Training) |
 | KTAE | 2025 | Same as GRPO's | Yes | Yes | Token-level advantage estimation | Group-based reward | [Paper](https://arxiv.org/pdf/2505.16826) | [Code](https://github.com/ZNLP/KTAE) |
+| TailRL | 2026 | Log tail-probability of reward | No | No | Harmonic mixture of Best-of-k gradients | Group-based continuous reward | [Paper](https://arxiv.org/abs/2609.02987) | [Code](https://github.com/Zanette-Labs/TailRL) [Website](https://zanette-labs.github.io/TailRL-website/) |
 
 
 ## Sec4.1 Task: Search & Research Agent
